@@ -1,4 +1,4 @@
 type of ice-creams
 chocolate with ice cube
-vanilla without ice cube
+vanilla with  ice cube
 strawberry ice creams
